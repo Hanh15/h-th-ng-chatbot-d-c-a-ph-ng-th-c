@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+langchain-openai
+langchain-core
+langgraph
+sentence-transformers
+chromadb
+aiofiles
+neo4j
+pytest
+pytest-asyncio
+celery
+redis

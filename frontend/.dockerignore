@@ -1,0 +1,13 @@
+# Dependencies and build outputs
+node_modules
+.next
+out
+
+# Local tooling
+.git
+.vscode
+
+# Env and logs
+.env
+.env.*
+*.log

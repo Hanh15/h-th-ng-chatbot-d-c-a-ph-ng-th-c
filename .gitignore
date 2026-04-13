@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Environment
+.env
+
+# Logs and runtime artifacts
+logs/
+*.log
+
+# Local/editor/cache
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build/cache
+node_modules/
+.next/
+dist/
+build/
+
+# Data artifacts not required for source upload
+data_test/
+data/embeddings/
+
+# Tests (exclude from upload)
+tests/
+test_*.py
+*_test.py
+
+# Markdown policy: keep only one guide file at repo root
+*.md
+!/README.md

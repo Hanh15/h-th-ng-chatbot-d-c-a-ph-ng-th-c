@@ -1,0 +1,24 @@
+# Git and local tooling
+.git
+.gitignore
+.vscode
+
+# Python artifacts
+.venv
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+
+# Runtime and generated data (mounted as volume in docker-compose)
+data/
+logs/
+
+# Frontend source is not needed in backend/celery image context
+frontend/
+
+# Misc
+*.log
+*.tmp
